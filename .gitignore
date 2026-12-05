@@ -1,0 +1,14 @@
+# raw and derived data (too large / redistribute from source)
+crops.csv
+crops_latin1.csv
+sample.csv
+sample_x30.csv
+*.zip
+Production_Crops_Livestock_E_*.csv
+
+# local Hive / Derby metastore
+metastore_db/
+derby.log
+
+# stray log
+pig_1795682274110.log
