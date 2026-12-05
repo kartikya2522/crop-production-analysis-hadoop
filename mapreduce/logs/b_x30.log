@@ -1,0 +1,89 @@
+packageJobJar: [/tmp/hadoop-unjar8869427529624710045/] [] /tmp/streamjob1409192290506903050.jar tmpDir=null
+2026-11-26 11:17:55,182 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-11-26 11:17:55,499 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-11-26 11:17:59,410 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/karti/.staging/job_1795666606501_0005
+2026-11-26 11:18:00,113 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-26 11:18:00,128 INFO net.NetworkTopology: Adding a new node: /default-rack/127.0.0.1:9866
+2026-11-26 11:18:00,652 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-26 11:18:00,873 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1795666606501_0005
+2026-11-26 11:18:00,873 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-26 11:18:01,254 INFO conf.Configuration: resource-types.xml not found
+2026-11-26 11:18:01,255 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-26 11:18:01,386 INFO impl.YarnClientImpl: Submitted application application_1795666606501_0005
+2026-11-26 11:18:01,463 INFO mapreduce.Job: The url to track the job: http://IDEAPAD5i.localdomain:8088/proxy/application_1795666606501_0005/
+2026-11-26 11:18:01,465 INFO mapreduce.Job: Running job: job_1795666606501_0005
+2026-11-26 11:18:12,386 INFO mapreduce.Job: Job job_1795666606501_0005 running in uber mode : false
+2026-11-26 11:18:12,388 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-26 11:18:22,623 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-26 11:18:29,723 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-26 11:18:30,742 INFO mapreduce.Job: Job job_1795666606501_0005 completed successfully
+2026-11-26 11:18:30,901 INFO mapreduce.Job: Counters: 57
+	File System Counters
+		FILE: Number of bytes read=18885156
+		FILE: Number of bytes written=38610587
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=185843146
+		HDFS: Number of bytes written=4228
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Data-local map tasks=1
+		Rack-local map tasks=1
+		Total time spent by all maps in occupied slots (ms)=16059
+		Total time spent by all reduces in occupied slots (ms)=4674
+		Total time spent by all map tasks (ms)=16059
+		Total time spent by all reduce tasks (ms)=4674
+		Total vcore-milliseconds taken by all map tasks=16059
+		Total vcore-milliseconds taken by all reduce tasks=4674
+		Total megabyte-milliseconds taken by all map tasks=16444416
+		Total megabyte-milliseconds taken by all reduce tasks=4786176
+	Map-Reduce Framework
+		Map input records=1500000
+		Map output records=551010
+		Map output bytes=17782920
+		Map output materialized bytes=18885162
+		Input split bytes=210
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=164
+		Reduce shuffle bytes=18885162
+		Reduce input records=551010
+		Reduce output records=164
+		Spilled Records=1102020
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=861
+		CPU time spent (ms)=10650
+		Physical memory (bytes) snapshot=1512529920
+		Virtual memory (bytes) snapshot=7645380608
+		Total committed heap usage (bytes)=1448083456
+		Peak Map Physical memory (bytes)=610189312
+		Peak Map Virtual memory (bytes)=2547105792
+		Peak Reduce Physical memory (bytes)=292728832
+		Peak Reduce Virtual memory (bytes)=2552426496
+	Crops
+		PositiveRows=565590
+		SkippedRows=25080
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=185842936
+	File Output Format Counters 
+		Bytes Written=4228
+2026-11-26 11:18:30,901 INFO streaming.StreamJob: Output directory: /crops/output/b_x30
+
+real	0m38.495s
+user	0m8.623s
+sys	0m0.781s

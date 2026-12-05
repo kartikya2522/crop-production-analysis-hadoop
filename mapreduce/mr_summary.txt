@@ -1,0 +1,54 @@
+== job a on sample
+		Map input records=50000
+		Reduce input records=18853
+		Shuffled Maps =2
+		Failed Shuffles=0
+		ProductionRows=18853
+		SkippedRows=836
+	Shuffle Errors
+real	0m43.389s
+== job a on x30
+		Map input records=1500000
+		Reduce input records=565590
+		Shuffled Maps =2
+		Failed Shuffles=0
+		ProductionRows=565590
+		SkippedRows=25080
+	Shuffle Errors
+real	0m41.544s
+== job a on full
+		Map input records=4209111
+		Reduce input records=1183671
+		Shuffled Maps =4
+		Failed Shuffles=0
+		ProductionRows=1183671
+		SkippedRows=41504
+	Shuffle Errors
+real	0m46.609s
+== job b on sample
+		Map input records=50000
+		Reduce input records=18367
+		Shuffled Maps =2
+		Failed Shuffles=0
+		PositiveRows=18853
+		SkippedRows=836
+	Shuffle Errors
+real	0m33.832s
+== job b on x30
+		Map input records=1500000
+		Reduce input records=551010
+		Shuffled Maps =2
+		Failed Shuffles=0
+		PositiveRows=565590
+		SkippedRows=25080
+	Shuffle Errors
+real	0m38.495s
+== job b on full
+		Map input records=4209111
+		Reduce input records=1144608
+		Shuffled Maps =4
+		Failed Shuffles=0
+		PositiveRows=1183671
+		SkippedRows=41504
+	Shuffle Errors
+real	0m45.589s
